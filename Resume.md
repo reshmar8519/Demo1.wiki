@@ -12,7 +12,7 @@ Dedicated and Resourceful with good interpersonal skills and ability to interact
 Excellent communication, problem solving and analytical skills, along with the ability to multitask effectively under challenging conditions.
 
 
-<strong>TECHNICAL KNOWLEDGE</strong>
+### TECHNICAL KNOWLEDGE
 
 Operating Systems	   	: Windows
 Programming Languages	: HTML, CSS, XML
@@ -21,9 +21,9 @@ Tools			            : Jabber, WebEx, Footprint, RSA, Cisco VPN, VNC, Salesforce
 Applications			: Parity (Bit9), Safend, Autonomy, Jira, Active Directory, MS 
    office
 
-<strong>CERTIFICATIONS	: CCNA</strong>
+### CERTIFICATIONS	: CCNA
 
-<strong>PROFESSIONAL EXPERIENCE</strong>
+### PROFESSIONAL EXPERIENCE
 
 Employer 			: Planned Career Break 	 Jan, 2015 – Present
 Role 	       	        	            : Stay at home mom
@@ -65,9 +65,7 @@ process. My role was to support the customers with setting up the connection, co
 
 
 
-
-
-<strong>EDUCATIONAL DEVELOPMENT</strong>
+### EDUCATIONAL DEVELOPMENT
 
 | Bachelor of Technology IT, 2007| Engineering College Kidangoor, Kerala|
 |--------------------------------|--------------------------------------|
@@ -75,7 +73,7 @@ process. My role was to support the customers with setting up the connection, co
 | Class X, 2001                  | Madhya Pradesh Board                 |
 
 
-<strong>PERSONAL INFORMATION</strong>			
+###PERSONAL INFORMATION			
 
 |Date Of Birth					|:	03/05/1985                                       |
 |-------------------------------|----------------------------------------------------|
