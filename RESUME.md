@@ -13,7 +13,7 @@ Excellent communication, problem solving and analytical skills, along with the a
 
 
 
-###PERSONAL INFORMATION			
+### PERSONAL INFORMATION			
 
 |Date Of Birth					|:	03/05/1985                                       |
 |-------------------------------|----------------------------------------------------|
