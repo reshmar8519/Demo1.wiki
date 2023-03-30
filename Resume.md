@@ -5,7 +5,7 @@
 
 # TECHNICAL SUPPORT ENGINEER
 
-<strong>PROFILE & STRENGTHS</strong>
+### PROFILE & STRENGTHS
 
 Technical Support Engineer with 5 year of experience managing technical services and support operations both onshore and offshore.
 Dedicated and Resourceful with good interpersonal skills and ability to interact effectively with clients and all levels of management. 
@@ -14,12 +14,10 @@ Excellent communication, problem solving and analytical skills, along with the a
 
 ### TECHNICAL KNOWLEDGE
 
-Operating Systems	   	: Windows
-Programming Languages	: HTML, CSS, XML
-Tools			            : Jabber, WebEx, Footprint, RSA, Cisco VPN, VNC, Salesforce
-                                                   ZOHO CRM, TeamViewer, Git
-Applications			: Parity (Bit9), Safend, Autonomy, Jira, Active Directory, MS 
-   office
+|Operating Systems	   	|: Windows |
+|Programming Languages	|: HTML, CSS, XML|
+|Tools			            |: Jabber, WebEx, Footprint, RSA, Cisco VPN, VNC, Salesforce ZOHO CRM, TeamViewer, Git|
+|Applications			|: Parity (Bit9), Safend, Autonomy, Jira, Active Directory, MSOffice |
 
 ### CERTIFICATIONS	: CCNA
 
