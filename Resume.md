@@ -23,12 +23,12 @@ Excellent communication, problem solving and analytical skills, along with the a
 
 ### PROFESSIONAL EXPERIENCE
 
-Employer 			: Planned Career Break 	 Jan, 2015 – Present
-Role 	       	        	            : Stay at home mom
-Description			: Took intentional career break to focus on the wellbeing of my    
-kids and family alongwith myself. In the meantime also learnt       more about multitasking, time management and Finance management. Now with everything settled looking forward to an opportunity to rejoin the work force and focus on my career progression.
+|Employer 			|: Planned Career Break 	 Jan, 2015 – Present|
+|-------------------------------|---------------------------------------------------|
+|Role 	       	        	            |: Stay at home mom|
+|Description			|: Took intentional career break to focus on the wellbeing of my kids and family along with myself. In the meantime also learnt  more about multitasking, time management and Finance management. Now with everything settled looking forward to an opportunity to rejoin the work force and focus on my career progression.|
 
-Employer  			 : ZS Associates		 Apr 17, 2013 – Dec 31 2014
+|Employer  			| : ZS Associates		 Apr 17, 2013 – Dec 31 2014|
 Role 	       	        	             : Helpdesk Associate
 Description		             : At ZS my responsibilities were to provide global support all the   
 Internal ZSers regarding any Technical Issues regarding their system ,any server or network issues, also provide accesses and so to various file servers, authorizations on project or Virtual machines or so . We used to provide access on different servers, projects, FTP’s, Mailboxes etc. Also have to work in Monitoring alerts for various servers and data centers across the globe. Rather than Phone and email support also used to provide floor support as well.
