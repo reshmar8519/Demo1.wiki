@@ -19,7 +19,7 @@ Description	          	|: At Ceylon InfoTech my responsibilities were to handle 
 |Employer  			 |: Smartlogix Technologies 	Oct 12, 2010 - Mar 31,2012|
 |------------------------------ -|--------------------------------------------------------|
 |Role           	         |: Web Designer|
-|Description			 |: At Smartlogix my responsibilities were to develop user friendly and attractive websites using tools like HTML ,CSS, JavaScript,  Photoshop, Dreamweaver etc.Sample projects Handled :  www.atvm.com.au, http://spikedesign.com.au/site/ , https://aliign.com/|
+|Description			 |: At Smartlogix my responsibilities were to develop user friendly and attractive websites using tools like HTML ,CSS, JavaScript,  Photoshop, Dreamweaver etc.Sample projects Handled :  www.atvm.com.au, http://spikedesign.com.au/site/ , https://aliign.com/ |
 
 |Employer    			 |: Sutherland Global Services  Oct 3, 2008 - Aug 28,2009|
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------|
