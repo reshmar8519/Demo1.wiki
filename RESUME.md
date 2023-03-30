@@ -2,7 +2,7 @@
 <p style="text-align:right">Mobile: 08975655779</p>
 <p style="text-align:right">Email: reshremasan03@gmail.com</p>
 
-![reshma_remasan](//C:/Users/reshma/Downloads/reshma_remasan.jpg)
+![reshma_remasan](C:/Users/reshma/Downloads/reshma_remasan.jpg)
 <img src="/assets/img/MarineGEO_logo.png" alt="MarineGEO circle logo" style="height: 100px; width:100px;"/>
 
 # TECHNICAL SUPPORT ENGINEER
