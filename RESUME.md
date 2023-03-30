@@ -17,9 +17,9 @@ Excellent communication, problem solving and analytical skills, along with the a
 
 ### PERSONAL INFORMATION			
 
-|Date Of Birth					|:	03/05/1985                                       |
+|Date Of Birth					|:	00/00/0000                                     |
 |-------------------------------|----------------------------------------------------|
-|Address						|E 1127 Brigade NorthRidge Yelahanka Bangalore 560064|
+|Address						| Bangalore 560064|
 
 
 
