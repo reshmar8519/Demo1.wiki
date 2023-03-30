@@ -27,7 +27,7 @@ Description	          	|: At Ceylon InfoTech my responsibilities were to handle 
 |Client name			 |: Symantec corporation (Norton Antivirus)|
 |Description 			 |: Symantec corporation provide a number of antivirus product from which my role was to specifically support products from Norton and to help the customer by troubleshooting the issues with antivirus and virus-related issues.|
 
-|Employer  			 : Slash Support 		Sep 24, 2007 - Dec 31, 2007
+|Employer  			|: Slash Support 		Sep 24, 2007 - Dec 31, 2007|
 |-------------------------------|---------------------------------------------------------|
 |Role        			|: Technical Support Executive|
 |Client name		        |: Vonage (The number 1# rated digital phone service in US)|
