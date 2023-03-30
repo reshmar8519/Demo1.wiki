@@ -1,6 +1,6 @@
 ## RESHMA REMASAN				
-<p style="text-align:right">Mobile: 08975655779</p>
-<p style="text-align:right">Email: reshremasan03@gmail.com</p>
+<p style="text-align:right">Mobile: xxxxxxxxxx</p>
+<p style="text-align:right">Email:  xxxxxxx@gmail.com</p>
 
 ![reshma_remasan](C:/Users/reshma/Downloads/reshma_remasan.jpg)
 <img src="C:/Users/reshma/Downloads/reshma_remasan.jpg" alt="reshma_remasan" style="height: 100px; width:100px;"/>
