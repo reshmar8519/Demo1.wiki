@@ -1,5 +1,5 @@
 
-|Operating Systems	   	|: Windows |
+|Operating System|: Windows |
 |------------------------------|------------|
 |Programming Languages	|: HTML, CSS, XML|
 |Tools			            |: Jabber, WebEx, Footprint, RSA, Cisco VPN, VNC, Salesforce ZOHO CRM, TeamViewer, Git|
