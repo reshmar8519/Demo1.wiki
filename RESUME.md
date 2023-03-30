@@ -12,27 +12,6 @@ Dedicated and Resourceful with good interpersonal skills and ability to interact
 Excellent communication, problem solving and analytical skills, along with the ability to multitask effectively under challenging conditions.
 
 
-### TECHNICAL KNOWLEDGE
-|Operating Systems	   	|: Windows |
-|------------------------------|------------|
-|Programming Languages	|: HTML, CSS, XML|
-|Tools			            |: Jabber, WebEx, Footprint, RSA, Cisco VPN, VNC, Salesforce ZOHO CRM, TeamViewer, Git|
-|Applications			|: Parity (Bit9), Safend, Autonomy, Jira, Active Directory, MSOffice |
-
-### CERTIFICATIONS	: CCNA
-
-
-
-
-
-
-### EDUCATIONAL DEVELOPMENT
-
-| Bachelor of Technology IT, 2007| Engineering College Kidangoor, Kerala|
-|--------------------------------|--------------------------------------|
-| Class XII, 2003                | Kerala Board                         |
-| Class X, 2001                  | Madhya Pradesh Board                 |
-
 
 ###PERSONAL INFORMATION			
 
