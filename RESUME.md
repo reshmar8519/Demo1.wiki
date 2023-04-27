@@ -1,8 +1,8 @@
 # Table of Contents
 1. [PROFILE-&-STRENGTHS](#PROFILE-&-STRENGTHS) 
 2. [PROFESSIONAL-EXPERIENCE ](#Professional-Experience)
-![123](C:\Users\reshma\Documents\TechWriting\Git\Repository\Demo1\Wiki Images\kingfisher-2046453__340)
-
+![123](C:\Users\reshma\Documents\TechWriting\Git\Repository\Demo1\Wiki Images\kingfisher-2046453__340.jpg)
+<img src="C:\Users\reshma\Documents\TechWriting\Git\Repository\Demo1\Wiki Images\kingfisher-2046453__340.jpg" alt="123" style="height: 100px; width:100px;"/>
 
 ## RESHMA REMASAN				
 <p style="text-align:right">Mobile: xxxxxxxxxx</p>
